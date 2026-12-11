@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# AI & LLM documentation
+# https://seeding.hk/llms.txt
+# https://seeding.hk/llms-full.txt
+
+Sitemap: https://seeding.hk/sitemap.xml

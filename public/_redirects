@@ -1,0 +1,3 @@
+# Match live site redirect from /en to /
+/en / 301
+/en/ / 301

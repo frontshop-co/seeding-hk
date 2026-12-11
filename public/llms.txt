@@ -1,0 +1,38 @@
+# SEEDING CONSULTANTS LIMITED (種子諮詢有限公司)
+
+> Devotion on Business Powered by Professionalism. Seeding Consultants Limited is a licensed corporate advisory, accounting, audit, tax, and company secretary firm in Hong Kong (TCSP License No. TC008735) serving SMEs, startups, and overseas companies.
+
+## Company Overview
+
+- **Legal Name:** SEEDING CONSULTANTS LIMITED (種子諮詢有限公司)
+- **License No.:** TC008735 (Hong Kong Trust or Company Service Provider)
+- **Location:** Unit 309, 3/F, Phase I, Austin Tower, 22 - 26 Austin Avenue, Tsim Sha Tsui, Kowloon, Hong Kong
+- **Telephone:** +852 2382 8848
+- **WhatsApp:** +852 6577 0391 (https://wa.me/85265770391)
+- **Email:** cs@seeding.hk
+- **Languages:** English (`/`), Traditional Chinese (`/tc/`)
+
+## Core Services
+
+- **Accounting Bookkeeping:** Regular recording, classification, and summarization of financial transactions, AR/AP management, bank reconciliation, and financial statements.
+- **Audit Engagement:** Independent examination of financial records and systems to assess accuracy and regulatory compliance, identifying risks and reporting improvements.
+- **Tax Advisory:** Tax planning, compliance with Hong Kong tax laws and regulations, and resolving tax matters to optimize tax efficiency and manage risk.
+- **Company Secretary:** Corporate records maintenance, statutory and regulatory filings, corporate governance compliance, and strategic leadership support.
+- **Additional Corporate Services:** Hong Kong limited/unlimited and offshore company formation, bank account opening assistance, registered address, virtual office solutions, trademark registration, and company deregistration.
+
+## Industry Expertises
+
+Trading, Law & Regulations, Manufacturing, Marketing, Retails & Online Shops, Restaurants, Consultancy, IT & Technology.
+
+## Pages & AI-Readable Documents
+
+- [English Homepage (HTML)](https://seeding.hk/): Full English website for Seeding Consultants Limited.
+- [English Homepage (Markdown)](https://seeding.hk/index.md): Clean Markdown version of the English page.
+- [Traditional Chinese Homepage (HTML)](https://seeding.hk/tc/): 種子諮詢有限公司繁體中文主頁.
+- [Traditional Chinese Homepage (Markdown)](https://seeding.hk/tc/index.md): 繁體中文主頁純文字 Markdown 版本.
+- [Complete Site Content (Full Markdown)](https://seeding.hk/llms-full.txt): Single-file combined English and Traditional Chinese content of the entire website.
+
+## Optional
+
+- [XML Sitemap](https://seeding.hk/sitemap.xml): Search engine sitemap with language alternates.
+- [Robots Policy](https://seeding.hk/robots.txt): Crawler access policy.
